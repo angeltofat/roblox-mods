@@ -1,0 +1,11 @@
+GillaWebsite/
+├─ src/
+│   ├─ index.html
+│   ├─ css/
+│   │   └─ styles.css
+│   ├─ js/
+│   │   ├─ app.js
+│   │   └─ eos_connect.js
+│   └─ eos_connect.h
+├─ build.bat
+└─ README.md
